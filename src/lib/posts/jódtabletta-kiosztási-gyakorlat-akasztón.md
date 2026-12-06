@@ -14,7 +14,7 @@ excerpt: A Bács-Kiskun Vármegyei Területi Védelmi Bizottság, a Bács-Kiskun
 ---
 A Művelődési ház adott helyt a köteles polgári védelmi szervezeteibe beosztott személyek szakkiképzésének, melynek részeként a jódtabletta kiosztás eljárásrendjének begyakorlására is sor került. 
 
-Akasztó polgármestere, Suhajda Antal köszöntője után Szipőcs Péter tű. alezredes a település veszélyeztetettségéről, a polgári védelmi szervezetekről, a lakosság riasztásával és a polgári védelmi szervezetek működésbe lépésével kapcsolatos feladatokról tartott előadást. 
+Akasztó polgármestere, Suhajda Antal köszöntője után a Kiskunhalasi Katasztrófavédelmi Kirendeltség polgári védelmi felügyelője, Szipőcs Péter tű. alezredes a település veszélyeztetettségéről, a polgári védelmi szervezetekről, a lakosság riasztásával és a polgári védelmi szervezetek működésbe lépésével kapcsolatos feladatokról tartott előadást. 
 
 Az általános ismertetőt követően a Bács-Kiskun Vármegyei Területi Védelmi Bizottság titkára tartott előadást, amelyben átfogó képet rajzolt az országban működő nukleáris létesítményekről, külön fókuszálva a Paksi Atomerőműre és a hozzá kapcsolódó Kiégett Kazetták Átmeneti Tárolójára, valamint a Nemzeti Radioaktív Hulladék Tárolóra. Ismertette az országos nukleárisbaleset-elhárítási rendszer célját, az abban érintett központi, ágazati, területi és helyi szerveit, működési állapotait. Az előadás további részében részletesen ismertette a lakosságriasztás működését, illetve a Sürgős Óvintézkedési Zónában tervezett lakosságvédelmi intézkedések tartalmát, eljárásrendjét és lényegét.  
 
@@ -25,6 +25,8 @@ A gyakorlati tevékenység után Szipőcs Péter tű. alezredes a téli időjár
 A település polgári védelmi szervezeteibe beosztott 55 fő érdemi elméleti ismeretekkel és gyakorlati fogásokkal ismerkedett meg, melyek egyaránt hozzájárulnak biztonságukhoz. 
 
 A képzés és gyakorlat megvalósulását a helyszínen végigkövette Turánné Török Ágnes Kiskőrös Járás Helyi Védelmi Bizottság elnöke, több helyi védelmi bizottság honvédelmi elnökhelyettese és a Bács-Kiskun Megyei Polgári Védelmi Szövetség elnöke. 
+
+
 
 ![](/images/2026-11-26-1.jpg)
 
@@ -63,8 +65,6 @@ A képzés és gyakorlat megvalósulását a helyszínen végigkövette Turánn�
 ```
 
 ```
-
-
 
 ```
 
