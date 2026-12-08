@@ -6,11 +6,11 @@ scaleDown: false
 categories:
   - hirek
   - kepzesek
-excerpt: A Bács-Kiskun Vármegyei Területi Védelmi Bizottság, a Bács-Kiskun
-  Megyei Katasztrófavédelmi Igazgatóság, Akasztó Község és a Bács-Kiskun
-  Vármegyei Polgári Védelmi Szövetség közös rendezésében és anyagi támogatásával
-  a köteles polgári védelmi szervezeteibe beosztott személyek részvételével
-  szakkiképzés és jódtabletta kiosztási gyakorlat zajlott november 26-án.
+excerpt: A Bács-Kiskun Megyei Területi Védelmi Bizottság, a Bács-Kiskun Megyei
+  Katasztrófavédelmi Igazgatóság, Akasztó Község és a Bács-Kiskun Vármegyei
+  Polgári Védelmi Szövetség közös rendezésében és anyagi támogatásával a köteles
+  polgári védelmi szervezeteibe beosztott személyek részvételével szakkiképzés
+  és jódtabletta kiosztási gyakorlat zajlott november 26-án.
 ---
 A Művelődési ház adott helyt a köteles polgári védelmi szervezeteibe beosztott személyek szakkiképzésének, melynek részeként a jódtabletta kiosztás eljárásrendjének begyakorlására is sor került. 
 
@@ -24,9 +24,7 @@ A gyakorlati tevékenység után Szipőcs Péter tű. alezredes a téli időjár
 
 A település polgári védelmi szervezeteibe beosztott 55 fő érdemi elméleti ismeretekkel és gyakorlati fogásokkal ismerkedett meg, melyek egyaránt hozzájárulnak biztonságukhoz. 
 
-A képzés és gyakorlat megvalósulását a helyszínen végigkövette Turánné Török Ágnes Kiskőrös Járás Helyi Védelmi Bizottság elnöke, több helyi védelmi bizottság honvédelmi elnökhelyettese és a Bács-Kiskun Megyei Polgári Védelmi Szövetség elnöke. 
-
-
+A képzés és gyakorlat megvalósulását a helyszínen végigkövette Turánné Török Ágnes Kiskőrös Járás Helyi Védelmi Bizottság elnöke, több helyi védelmi bizottság honvédelmi elnökhelyettese és a Bács-Kiskun Vármegyei Polgári Védelmi Szövetség elnöke. 
 
 ![](/images/2026-11-26-1.jpg)
 
