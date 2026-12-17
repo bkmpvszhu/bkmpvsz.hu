@@ -1,0 +1,1 @@
+import{B as e,I as t,S as n,T as r,a as i}from"./DMKX50NB.js";var a=r(`<svg width="1em" height="1em" aria-hidden="true"><use></use></svg>`);function o(r,o){var s=a(),c=e(s);t(()=>i(c,`href`,`/icons.svg#${o.name??``}`)),n(r,s)}export{o as t};
